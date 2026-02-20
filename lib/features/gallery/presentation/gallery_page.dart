@@ -21,19 +21,16 @@ class GalleryPage extends StatelessWidget {
               icon: SvgPicture.asset(
                 'assets/icons/home_icon.svg',
               ),
-              label: '',
             ),
             BottomNavigationBarItem(
               icon: SvgPicture.asset(
                 'assets/icons/camera_icon.svg',
               ),
-              label: '',
             ),
             BottomNavigationBarItem(
               icon: SvgPicture.asset(
                 'assets/icons/user_filled_icon.svg',
               ),
-              label: '',
             ),
           ],
         ),

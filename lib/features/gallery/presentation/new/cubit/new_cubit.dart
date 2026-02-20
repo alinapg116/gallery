@@ -61,8 +61,9 @@ class NewCubit extends Cubit<NewState> {
   }
 
   Future<void> loadMore() async {
-    if (state.isLoadingMore || state.hasReachedMax)
+    if (state.isLoadingMore || state.hasReachedMax) {
       return;
+    }
 
     try {
       emit(state.copyWith(isLoadingMore: true));
